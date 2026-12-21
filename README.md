@@ -26,7 +26,7 @@
 
 I'm an Information Technology student in Vietnam, specializing in **Artificial Intelligence**. I enjoy taking ideas all the way from a model or agent workflow to a product people can actually use — with APIs, interfaces, tests, deployment and measurable behavior.
 
-My current work sits at the intersection of **agentic AI**, **computer vision** and **backend engineering**. I am especially interested in AI/ML engineering roles where research thinking and solid software engineering matter equally.
+My work spans **agentic AI**, **computer vision** and **backend engineering**. Recent projects include on-device image analysis, multi-UAV simulation and retrieval systems that show their sources. I am especially interested in AI/ML engineering roles where research thinking and solid software engineering matter equally.
 
 <p align="center">
   <img width="100%" src="./assets/terminal.svg" alt="Terminal profile for Nguyễn Đức Mạnh: AI focus, core strengths and selected projects" />
@@ -54,50 +54,23 @@ My current work sits at the intersection of **agentic AI**, **computer vision** 
 <!-- ============================== PROJECTS ============================== -->
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/ngducmanh21/Agent_orchestrator">Agent Orchestrator</a></h3>
-      An AI engineering workspace that indexes legacy codebases into Qdrant, explains files, searches code semantically and turns change requests into BA/SA impact plans. It also exposes the knowledge base and file operations through an MCP server for coding agents.<br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
-      <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" alt="Model Context Protocol" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>❤️ <a href="https://github.com/ngducmanh21/RPPG_Estimation_Web">Contactless Heart-Rate Estimation</a></h3>
-      An end-to-end rPPG web app that estimates heart rate from webcam or uploaded face video. The MTTS-CSTM pipeline returns BPM, confidence, SNR and a PPG waveform, with runtime metrics exposed through REST and WebSocket APIs.<br /><br />
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-      <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌱 <a href="https://github.com/ngducmanh21/GreenBIM-Analytics">GreenBIM Analytics</a></h3>
-      <b>MVP in progress.</b> A Vietnam-focused carbon analytics product that maps construction BOQ spreadsheets to emission factors, evaluates what-if material substitutions and turns the result into decision-ready reports.<br /><br />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/AI_Agent-16a085?style=flat-square" alt="AI Agent" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/ngducmanh21/Data-Observability-Lineage-Lab">Data Reliability Game Day</a></h3>
-      A hands-on reliability lab for detecting silent data failures through contracts, dbt tests, anomaly detection, lineage, SLOs and incident response — because a pipeline marked “SUCCESS” can still produce wrong data.<br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt" />
-      <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=111111" alt="DuckDB" />
-      <img src="https://img.shields.io/badge/Great_Expectations-EF6C00?style=flat-square" alt="Great Expectations" />
-    </td>
-  </tr>
-</table>
+### 👁️ [BridgeVision](https://github.com/ngducmanh21/BridgeVision)
 
-<p align="center">
-  <sub>Also exploring explainable medical VQA, model serving, LLM evaluation, responsible AI and competitive programming.</sub>
-</p>
+Concrete crack detection from photos or a camera. The web app runs an ONNX model locally in a Web Worker, overlays the detected regions and offers calibrated measurements. Images stay on the device during inference.
+
+### 🚁 [Multi UAV Coordination](https://github.com/ngducmanh21/Multi_UAV_Coordination)
+
+A campus delivery simulation with mission intake, UAV assignment, corridor reservations, a live map and operational reports. Its locations, battery levels and incidents are simulated.
+
+### 📚 [UTC RAG](https://github.com/ngducmanh21/UTC_Rag)
+
+A student-support chatbot and retrieval workspace. The RAG research module compares lexical, dense and hybrid search, reranking and citation-backed answers; its key-free preview returns source excerpts.
+
+### 🌊 [FloodLens](https://github.com/ngducmanh21/Flood_Detection)
+
+An interactive research demo for water-level forecasting in Kon Tum, Vietnam. It replays saved experiments and lets visitors inspect rainfall inputs, gauge history, forecasts and model comparisons. It is not a live warning service.
+
+**More work:** [Agent Orchestrator](https://github.com/ngducmanh21/Agent_orchestrator) · [Contactless Heart-Rate Estimation](https://github.com/ngducmanh21/RPPG_Estimation_Web) · [GreenBIM Analytics](https://github.com/ngducmanh21/GreenBIM-Analytics) · [Data Reliability Game Day](https://github.com/ngducmanh21/Data-Observability-Lineage-Lab)
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
