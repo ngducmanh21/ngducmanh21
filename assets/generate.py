@@ -46,7 +46,7 @@ def hero() -> str:
             f'style="animation-duration:{duration:.1f}s;animation-delay:{delay:.1f}s"/>'
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Nguyễn Đức Mạnh — AI Engineer · Agentic AI · Computer Vision">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Nguyễn Đức Mạnh — AI Research Engineer · Agentic AI · Computer Vision">
   <style>
     .particle {{ fill: {FG}; animation: pulse 3.2s ease-in-out infinite both; }}
     .orb-a {{ animation: drift-a 15s ease-in-out infinite alternate; }}
@@ -94,7 +94,7 @@ def hero() -> str:
   <rect x=".5" y=".5" width="999" height="279" rx="18" fill="none" stroke="{BORDER}"/>
   <text class="name" x="500" y="140" text-anchor="middle" fill="url(#shine)" stroke="url(#shine)" filter="url(#glow)">Nguyễn Đức Mạnh</text>
   <rect class="rule" x="355" y="162" width="290" height="2" rx="1" fill="url(#rule)"/>
-  <text class="role" x="500" y="204" text-anchor="middle">AI Engineer <tspan class="dot">·</tspan> Agentic AI <tspan class="dot">·</tspan> Computer Vision</text>
+  <text class="role" x="500" y="204" text-anchor="middle">AI Research Engineer <tspan class="dot">·</tspan> Agentic AI <tspan class="dot">·</tspan> Computer Vision</text>
 </svg>
 """
 
@@ -104,7 +104,7 @@ def hero() -> str:
 # personalize later.
 PROFILE_LINES = [
     ("cmd", "whoami"),
-    ("out", [(FG, "Nguyễn Đức Mạnh"), (COMMENT, " — "), (MUTED, "AI Engineer · Ha Noi, Viet Nam")]),
+    ("out", [(FG, "Nguyễn Đức Mạnh"), (COMMENT, " — "), (MUTED, "AI Research Engineer · Ha Noi, Viet Nam")]),
     ("cmd", "cat profile.yml"),
     ("kv", ("education", "Information Technology · AI specialization")),
     ("kv", ("focus    ", "Agent systems · Computer vision · ML products")),

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Nguyễn Đức Mạnh — AI Engineer · Agentic AI · Computer Vision">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Nguyễn Đức Mạnh — AI Research Engineer · Agentic AI · Computer Vision">
   <style>
     .particle { fill: #d8f3ff; animation: pulse 3.2s ease-in-out infinite both; }
     .orb-a { animation: drift-a 15s ease-in-out infinite alternate; }
@@ -46,5 +46,5 @@
   <rect x=".5" y=".5" width="999" height="279" rx="18" fill="none" stroke="#17354a"/>
   <text class="name" x="500" y="140" text-anchor="middle" fill="url(#shine)" stroke="url(#shine)" filter="url(#glow)">Nguyễn Đức Mạnh</text>
   <rect class="rule" x="355" y="162" width="290" height="2" rx="1" fill="url(#rule)"/>
-  <text class="role" x="500" y="204" text-anchor="middle">AI Engineer <tspan class="dot">·</tspan> Agentic AI <tspan class="dot">·</tspan> Computer Vision</text>
+  <text class="role" x="500" y="204" text-anchor="middle">AI Research Engineer <tspan class="dot">·</tspan> Agentic AI <tspan class="dot">·</tspan> Computer Vision</text>
 </svg>
