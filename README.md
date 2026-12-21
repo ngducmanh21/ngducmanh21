@@ -1,6 +1,6 @@
 <!-- ============================== HERO ============================== -->
 <p align="center">
-  <img width="100%" src="./assets/hero.svg" alt="Nguyễn Đức Mạnh — AI Engineer · Agentic AI · Computer Vision" />
+  <img width="100%" src="./assets/hero.svg" alt="Nguyễn Đức Mạnh — AI Research Engineer · Agentic AI · Computer Vision" />
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 I'm an Information Technology student in Vietnam, specializing in **Artificial Intelligence**. I enjoy taking ideas all the way from a model or agent workflow to a product people can actually use — with APIs, interfaces, tests, deployment and measurable behavior.
 
-My work spans **agentic AI**, **computer vision** and **backend engineering**. Recent projects include on-device image analysis, multi-UAV simulation and retrieval systems that show their sources. I am especially interested in AI/ML engineering roles where research thinking and solid software engineering matter equally.
+My work spans **agentic AI**, **computer vision** and **backend engineering**. Recent projects include on-device image analysis, multi-UAV simulation and retrieval systems that show their sources. I am especially interested in AI research engineering roles where research thinking and solid software engineering matter equally.
 
 <p align="center">
   <img width="100%" src="./assets/terminal.svg" alt="Terminal profile for Nguyễn Đức Mạnh: AI focus, core strengths and selected projects" />
@@ -128,7 +128,7 @@ An interactive research demo for water-level forecasting in Kon Tum, Vietnam. It
 <h2 align="center">Let's build something useful with AI.</h2>
 
 <p align="center">
-  If you're hiring for AI/ML engineering, computer vision or AI product roles, I'd be happy to connect.<br /><br />
+  If you're hiring for AI research engineering, computer vision or AI product roles, I'd be happy to connect.<br /><br />
   <a href="mailto:ndm211005@gmail.com"><img src="https://img.shields.io/badge/Start_a_conversation-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Nguyễn Đức Mạnh" /></a>
   <a href="https://www.linkedin.com/in/nguyen-manh-879b04302/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 </p>
