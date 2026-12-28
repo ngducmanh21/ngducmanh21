@@ -1,6 +1,6 @@
 <!-- ============================== HERO ============================== -->
 <p align="center">
-  <img width="100%" src="./assets/hero.svg" alt="Nguyễn Đức Mạnh — AI Research Engineer · Agentic AI · Computer Vision" />
+  <img width="100%" src="./assets/hero.svg" alt="Nguyễn Đức Mạnh — AI Research Engineer · Agentic AI · Multimodal" />
 </p>
 
 <p align="center">
